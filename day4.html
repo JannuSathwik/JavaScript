@@ -8,13 +8,19 @@
 </head>
 <body>
     
-    <div class="login-box">
+    <div class="login-box"onsubmit="validateForm(event)">
+        <form action="">
         <h2>Login</h2>
-        Enter UserName:<input type="text" placeHolder="Enter Username">
-        Enter PassWord:<input type="text" placeHolder="Enter PassWord">
-        <button>Login</button>
-    </div>
+        Enter UserName:<input type="text"  placeHolder="Enter Username" name="Username">
+        <p id="usermessage" class="error"></p>
+        Enter PassWord:<input type="password"  placeHolder="Enter PassWord" name="Password">
+        <p id="passmessage" class="error"></p>
+        <input type="submit" value="Log in">
 
+       
+        </form>
+    </div>
+    
 
 
 

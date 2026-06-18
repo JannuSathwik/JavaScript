@@ -4,7 +4,7 @@ body{
 .login-box{
     width: 300px;
     border: 2px solid black;
-    padding: 20px;
+    padding: 10px;
     margin: 100px auto;
     background-color: white;
 }
@@ -13,7 +13,11 @@ input{
     height: 35px;
     margin-bottom: 10px;
 }
-button{
+input[type="submit"]{
+    background-color: rgb(96, 96, 235);
     width: 100%;
     height: 35px;
+}
+.error{
+    color:red;
 }
